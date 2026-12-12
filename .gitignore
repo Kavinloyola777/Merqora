@@ -1,0 +1,34 @@
+# Environment secrets
+.env
+
+# Java / Maven
+Backend/target/
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# Python
+forecasting/venv/
+forecasting/__pycache__/
+forecasting/**/*.pyc
+
+# IDE and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Database backups
+backups/
+*.dump
+
+# Environment files
+.env.*
+!.env.example
+
+# Local model files
+*.pkl
+
+# Incorrect local archive
+MERQORA_source_backup.tar.gz
