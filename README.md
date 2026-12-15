@@ -5,7 +5,11 @@ MERQORA is a full-stack enterprise intelligence platform designed to help busine
 
 It combines business analytics, predictive forecasting, and Retrieval-Augmented Generation (RAG) to provide an integrated platform for exploring business data.
 
----
+## Live Deployment
+
+**Application:** [MERQORA – Live Demo](http://16.178.240.5/)
+
+**Hosting Platform:** AWS EC2
 
 ## Technology Stack
 
@@ -94,8 +98,6 @@ It combines business analytics, predictive forecasting, and Retrieval-Augmented 
 - Dataset question answering using RAG
 - Local LLM integration through Ollama
 
----
-
 ## Architecture
 
 MERQORA follows a modular full-stack architecture:
@@ -121,30 +123,13 @@ flowchart TD
     F --> I[Nomic Embed Text]
 ```
 
----
-
 ## Deployment
 
-MERQORA supports Docker Compose-based deployment in local and AWS EC2 environments.
-
-### Local Deployment
-
-The local Docker Compose configuration runs the application services:
-
-- Frontend
-- Backend
-- PostgreSQL
-- Forecasting
-
-The local frontend is accessible at:
-
-`http://localhost:8081`
+MERQORA uses Docker Compose for containerized deployment.
 
 ### AWS EC2 Deployment
 
-The project includes a separate AWS Docker Compose configuration for deploying the application on an Amazon EC2 instance.
-
-Deployment configuration:
+The project includes a separate AWS Docker Compose configuration:
 
 `docker-compose.aws.yml`
 
@@ -160,11 +145,9 @@ Check running containers:
 docker compose --env-file .env -f docker-compose.aws.yml ps
 ```
 
-The AWS deployment uses Docker containers to run the application services. Environment variables and database configuration must be set up on the EC2 instance before starting the application.
+The AWS deployment uses Docker containers to run the application services. Environment variables and database configuration must be configured on the EC2 instance before starting the application.
 
 The AI functionality also requires the configured Ollama service and its language and embedding models to be accessible.
-
----
 
 ## AI and RAG Workflow
 
@@ -180,15 +163,11 @@ The AI functionality also requires the configured Ollama service and its languag
 
 This workflow enables the AI assistant to answer questions using relevant information retrieved from uploaded business datasets.
 
----
-
 ## Project Goal
 
 To build an integrated business intelligence platform that combines traditional analytics, predictive machine learning, and local AI-powered question answering.
 
 The project demonstrates full-stack application development, REST API integration, relational database management, machine learning integration, AI workflows, containerization, and cloud deployment.
-
----
 
 ## Author
 
@@ -199,3 +178,6 @@ B.Tech – Computer Science and Engineering (Data Science)
 - GitHub: [Kavinloyola777](https://github.com/Kavinloyola777)
 - Project: [MERQORA](https://github.com/Kavinloyola777/Merqora)
 
+---
+
+*MERQORA is a learning project demonstrating full-stack development, business analytics, predictive modeling, AI integration, and cloud deployment.*
