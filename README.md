@@ -54,7 +54,7 @@ It combines business analytics, predictive forecasting, and Retrieval-Augmented 
 3. [Orders Management](Screenshots/Orders%20Management.png)
 4. [Dataset Management](Screenshots/Dataset%20Management.png)
 5. [Dataset Analytics](Screenshots/Dataset%20Analytics.png)
-6. [Sales Forecasting](Screenshots/Sales%20Forecating.png)
+6. [Sales Forecasting](Screenshots/Sales%20Forecasting.png)
 7. [AI Assistant](Screenshots/Ai%20Assistant.png)
 
 ## Features
