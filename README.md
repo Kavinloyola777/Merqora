@@ -49,25 +49,25 @@ It combines business analytics, predictive forecasting, and Retrieval-Augmented 
 
 ## Application Screenshots
 
-### Login Page
+### 1. Login Page
 ![Login Page](Screenshots/Login%20page.png)
 
-### Dashboard
+### 2. Dashboard
 ![Dashboard](Screenshots/Dashboards.png)
 
-### Orders Management
+### 3. Orders Management
 ![Orders Management](Screenshots/Orders%20Management.png)
 
-### Dataset Management
+### 4. Dataset Management
 ![Dataset Management](Screenshots/Dataset%20Management.png)
 
-### Dataset Analytics
+### 5. Dataset Analytics
 ![Dataset Analytics](Screenshots/Dataset%20Analytics.png)
 
-### Sales Forecasting
+### 6. Sales Forecasting
 ![Sales Forecasting](Screenshots/Sales%20Forecating.png)
 
-### AI Assistant
+### 7. AI Assistant
 ![AI Assistant](Screenshots/Ai%20Assistant.png)
 
 ## Features
