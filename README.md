@@ -47,29 +47,28 @@ It combines business analytics, predictive forecasting, and Retrieval-Augmented 
 - Docker Compose
 - Nginx
 
----
-
 ## Application Screenshots
 
-### 1. Dataset Analytics
+### Login Page
+![Login Page](screenshots/Login%20page.png)
 
-Explore uploaded datasets through dataset profiling, statistical summaries, and data quality metrics.
+### Dashboard
+![Dashboard](screenshots/Dashboards.png)
 
-![Dataset Analytics](screenshots/dataset-analytics.png)
+### Orders Management
+![Orders Management](screenshots/Orders%20Management.png)
 
-### 2. Sales Forecasting
+### Dataset Management
+![Dataset Management](screenshots/Dataset%20Management.png)
 
-Visualize predicted sales trends, revenue metrics, and future forecasts through interactive charts.
+### Dataset Analytics
+![Dataset Analytics](screenshots/Dataset%20Analytics.png)
 
-![Sales Forecasting](screenshots/sales-forecasting.png)
+### Sales Forecasting
+![Sales Forecasting](screenshots/Sales%20Forecating.png)
 
-### 3. AI Business Assistant
-
-An AI-powered interface designed to answer questions using information retrieved from business datasets.
-
-![AI Assistant](screenshots/ai-assistant.png)
-
----
+### AI Assistant
+![AI Assistant](screenshots/Ai%20Assistant.png)
 
 ## Features
 
